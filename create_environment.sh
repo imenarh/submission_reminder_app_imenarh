@@ -98,6 +98,7 @@ cat > "$FOLDER/startup.sh" << "EOF"
 echo "Starting up Reminder app!"
 reminder_env=$(find . -type f -name "reminder.sh")
 
+cd $(dirname reminder_env)
 bash $reminder_env
 echo ""
 EOF
