@@ -12,7 +12,8 @@ A step by step guide to that tell you how to get a development env running:
 git clone https://github.com/imenarh/submission_reminder_app_imenarh
 cd submission_reminder_app_imenarh
 ```
-2. Run the `create_environment.sh` script to set up the project structure and populate the necessary files.
+
+2. Run the `create_environment.sh` script using the command below to set up the project structure and populate the necessary files.
 ```
 ./create_environment.sh
 ```
@@ -22,6 +23,8 @@ You should first `cd {name of the new submission_reminder_}` folder that was cre
 ```
 ./startup.sh
 ```
+This will run the Reminder app and find students that haven't submitted their assignments from the `submission.txt` file.
+
 4. To update the assignment being checked, you can run the `copilot_shell_script.sh` from the root of the project directory.
 ```
 ./copilot_shell_script.sh
